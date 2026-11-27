@@ -213,14 +213,13 @@
   @media(max-width:780px){.apply-in{grid-template-columns:1fr;padding:32px 24px;gap:26px}}
 
   /* CHANNELS */
-  .chan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
-  .chan{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:11px;padding:18px;transition:.16s}
+  .chan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:34px}
+  .chan{display:flex;align-items:center;gap:14px;min-width:0;border:1px solid var(--line);border-radius:11px;padding:18px;transition:.16s}
   .chan:hover{border-color:var(--line2)}
   .chan .ic{flex:none;color:var(--muted)}.chan:hover .ic{color:var(--blue)}
-  .chan .ic svg{width:22px;height:22px}
+  .chan .ic svg{display:block;width:22px;height:22px}
   .chan b{display:block;font-size:14.5px;font-weight:600}
   .chan span{color:var(--dim);font-size:13.5px}
-  @media(max-width:780px){.chan-grid{grid-template-columns:1fr}}
 
   /* FOOTER */
   footer{padding:38px 0;color:var(--dim);font-size:13px}
@@ -322,6 +321,8 @@
   "sameAs": [
     "https://www.youtube.com/channel/UC8p2tMegsjm2VUu5EK9yQWA",
     "https://www.instagram.com/leehyun_calc/",
+    "https://www.threads.com/@leehyun_calc",
+    "https://www.tiktok.com/@leehyun_calc",
     "https://www.unistudy.co.kr/tMain/newton8955"
   ]
 }
@@ -608,13 +609,19 @@
     <h2>매일의 수학은 여기에서.</h2>
     <div class="chan-grid">
       <a class="chan" href="https://www.youtube.com/channel/UC8p2tMegsjm2VUu5EK9yQWA" target="_blank" rel="noopener">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.5-.4-5.2a2.7 2.7 0 00-1.9-1.9C18.9 4.5 12 4.5 12 4.5s-6.9 0-8.7.4a2.7 2.7 0 00-1.9 1.9C1 8.5 1 12 1 12s0 3.5.4 5.2a2.7 2.7 0 001.9 1.9c1.8.4 8.7.4 8.7.4s6.9 0 8.7-.4a2.7 2.7 0 001.9-1.9C23 15.5 23 12 23 12zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg></span>
+        <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.5-.4-5.2a2.7 2.7 0 00-1.9-1.9C18.9 4.5 12 4.5 12 4.5s-6.9 0-8.7.4a2.7 2.7 0 00-1.9 1.9C1 8.5 1 12 1 12s0 3.5.4 5.2a2.7 2.7 0 001.9 1.9c1.8.4 8.7.4 8.7.4s6.9 0 8.7-.4a2.7 2.7 0 001.9-1.9C23 15.5 23 12 23 12zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg></span>
         <div><b>유튜브</b><span>이현 미적분 · 강의·풀이 영상</span></div></a>
       <a class="chan" href="https://www.instagram.com/leehyun_calc/" target="_blank" rel="noopener">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+        <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
         <div><b>인스타그램</b><span>@leehyun_calc</span></div></a>
+      <a class="chan" href="https://www.threads.com/@leehyun_calc" target="_blank" rel="noopener">
+        <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19.3 10.7C19.1 7 16.5 4.5 12.6 4.5c-4.4 0-7.6 3.1-7.6 7.5s3.2 7.5 7.6 7.5c2.5 0 4.6-.9 5.9-2.4"/><path d="M15.4 12.1c0-2.1-1.3-3.4-3.3-3.4-1.8 0-3.1 1.1-3.1 2.7 0 1.4 1 2.4 2.6 2.4 1.5 0 2.7-.8 3.8-1.7 1.4 1.1 2.6 2.7 1.8 4.4"/><path d="M15.4 12.1c.1 2.6-1.1 4.1-3.3 4.1"/></svg></span>
+        <div><b>스레드</b><span>@leehyun_calc</span></div></a>
+      <a class="chan" href="https://www.tiktok.com/@leehyun_calc" target="_blank" rel="noopener">
+        <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a4 4 0 11-3.2-3.9"/><path d="M14 6.5c1.3 1.7 3.2 2.7 5.5 2.8"/></svg></span>
+        <div><b>틱톡</b><span>@leehyun_calc</span></div></a>
       <a class="chan" href="https://pf.kakao.com/_ciPxnX/chat" target="_blank" rel="noopener">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.4 7 0 10-3.4 5.6L21 18l-.9-3a6.8 6.8 0 00.9-3.5z"/></svg></span>
+        <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.4 7 0 10-3.4 5.6L21 18l-.9-3a6.8 6.8 0 00.9-3.5z"/></svg></span>
         <div><b>카카오 채널</b><span>1:1 상담·문의 바로가기</span></div></a>
     </div>
   </div>
@@ -626,7 +633,7 @@
     <div><b>이현 IAS 수학·입시 컨설팅 연구소</b> <span style="color:var(--dim)">· Individualized Academic Strategy</span><br>
       서울 강남구 테헤란로 138 성홍타워 4층 408호 (역삼역 도보 2분)<br>
       <span style="color:var(--dim)">이현IAS 입시수학컨설팅연구소 · 대표 강영재 · 사업자등록번호 318-01-61225</span></div>
-    <div>© 2026 이현 IAS 수학·입시 컨설팅 연구소</div>
+    <div style="display:flex;gap:14px;align-items:center"><a href="privacy.html" style="color:var(--muted);text-decoration:underline;text-underline-offset:3px">개인정보처리방침</a><span>© 2026 이현 IAS 수학·입시 컨설팅 연구소</span></div>
   </div>
 </footer>
 
@@ -645,7 +652,7 @@
       <label for="mbEmail">이메일</label>
       <input class="mb-input" id="mbEmail" type="email" placeholder="name@example.com" autocomplete="email">
     </div>
-    <label class="mb-consent"><input type="checkbox" id="mbConsent"><span>개인정보(이메일) 수집·이용에 동의합니다. 자료 발송·안내 목적, 보유 1년.</span></label>
+    <label class="mb-consent"><input type="checkbox" id="mbConsent"><span><a href="privacy.html" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:underline;text-underline-offset:2px">개인정보(이메일) 수집·이용</a>에 동의합니다. 자료 발송·안내 목적, 보유 1년.</span></label>
     <div class="mb-actions">
       <button type="button" class="btn btn-line" id="mbCancel">취소</button>
       <button type="button" class="btn btn-primary" id="mbSubmit">자료 받기</button>
